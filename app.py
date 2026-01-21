@@ -222,7 +222,7 @@ if page == "Home":
     with hero_col1:
         st.image("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3", use_container_width=True)
     with hero_col2:
-        st.markdown("<h1 style='color: #F5C518; font-size: 70px; font-family: Arial Black; margin-bottom: 0px;'>CINEMATCH</h1>", unsafe_allow_html=True)
+        st.markdown("<h1 style='color: #F5C518; font-size: 50px; font-family: Arial Black; margin-bottom: 0px; white-space: nowrap;'>CINEMATCH</h1>", unsafe_allow_html=True)
         st.markdown("<h3 style='color: white; margin-top: -10px;'>UNCOVER THE NARRATIVE DNA OF CINEMA</h3>", unsafe_allow_html=True)
         st.write("")
         st.markdown("""
