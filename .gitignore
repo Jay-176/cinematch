@@ -1,0 +1,14 @@
+# Ignore System Files
+.DS_Store
+__pycache__/
+*.pyc
+
+# Ignore Virtual Environments
+venv/
+.env
+
+# Ignore Secrets
+.streamlit/secrets.toml
+
+# Ignore Large Raw Data (Since we use the .pkl file)
+*.csv
